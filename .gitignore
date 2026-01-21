@@ -1,0 +1,13 @@
+# Environment variables
+.env
+
+# Session and cookies
+cookies.json
+browser_data/
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+
